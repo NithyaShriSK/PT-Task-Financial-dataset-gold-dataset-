@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ganesh/OneDrive/Desktop/AI%20Workforce/PT-Task-Financial-dataset-gold-dataset-/mlruns/134098676070373959/models/m-219d2926157f4397bdc59a94ea61c145/artifacts
+creation_timestamp: 1758040865461
+experiment_id: '134098676070373959'
+last_updated_timestamp: 1758040869834
+model_id: m-219d2926157f4397bdc59a94ea61c145
+model_type: null
+name: XGBoost
+source_run_id: a367eeb9a7f644e7987fe32e778747a8
+status: 2
+status_message: null

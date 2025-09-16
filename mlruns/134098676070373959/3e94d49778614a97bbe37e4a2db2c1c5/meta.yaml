@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ganesh/OneDrive/Desktop/AI%20Workforce/PT-Task-Financial-dataset-gold-dataset-/mlruns/134098676070373959/3e94d49778614a97bbe37e4a2db2c1c5/artifacts
+end_time: 1758040861859
+entry_point_name: ''
+experiment_id: '134098676070373959'
+lifecycle_stage: active
+run_id: 3e94d49778614a97bbe37e4a2db2c1c5
+run_name: RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758040856310
+status: 3
+tags: []
+user_id: ganesh

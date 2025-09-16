@@ -1,8 +1,0 @@
-stages:
-  train:
-    cmd: python src/train.py
-    deps:
-      - src/model.py
-      - data/financial_regression.csv
-    outs:
-      - model
