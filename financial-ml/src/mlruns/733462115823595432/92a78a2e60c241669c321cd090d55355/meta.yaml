@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ganesh/OneDrive/Desktop/AI%20Workforce/PT-Task-Financial-dataset-gold-dataset-/financial-ml/src/mlruns/733462115823595432/92a78a2e60c241669c321cd090d55355/artifacts
+end_time: 1758001733715
+entry_point_name: ''
+experiment_id: '733462115823595432'
+lifecycle_stage: active
+run_id: 92a78a2e60c241669c321cd090d55355
+run_name: Support Vector Regressor
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758001728282
+status: 3
+tags: []
+user_id: ganesh

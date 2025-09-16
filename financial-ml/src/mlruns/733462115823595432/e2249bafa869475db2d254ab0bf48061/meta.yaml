@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ganesh/OneDrive/Desktop/AI%20Workforce/PT-Task-Financial-dataset-gold-dataset-/financial-ml/src/mlruns/733462115823595432/e2249bafa869475db2d254ab0bf48061/artifacts
+end_time: 1758001879493
+entry_point_name: ''
+experiment_id: '733462115823595432'
+lifecycle_stage: active
+run_id: e2249bafa869475db2d254ab0bf48061
+run_name: Gradient Boosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758001858967
+status: 3
+tags: []
+user_id: ganesh

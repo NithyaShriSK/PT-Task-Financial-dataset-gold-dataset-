@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ganesh/OneDrive/Desktop/AI%20Workforce/PT-Task-Financial-dataset-gold-dataset-/financial-ml/src/mlruns/733462115823595432/models/m-faa0354f31cc4ccbafd75f5c0307bd18/artifacts
+creation_timestamp: 1758000781045
+experiment_id: '733462115823595432'
+last_updated_timestamp: 1758000784982
+model_id: m-faa0354f31cc4ccbafd75f5c0307bd18
+model_type: null
+name: Gradient_Boosting
+source_run_id: 6b1cae652ce54edea180b770b8609ff7
+status: 2
+status_message: null

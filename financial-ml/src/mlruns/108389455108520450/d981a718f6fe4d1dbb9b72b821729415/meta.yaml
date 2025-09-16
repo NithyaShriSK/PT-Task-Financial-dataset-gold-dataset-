@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ganesh/OneDrive/Desktop/AI%20Workforce/PT-Task-Financial-dataset-gold-dataset-/financial-ml/src/mlruns/108389455108520450/d981a718f6fe4d1dbb9b72b821729415/artifacts
+end_time: 1758000439704
+entry_point_name: ''
+experiment_id: '108389455108520450'
+lifecycle_stage: active
+run_id: d981a718f6fe4d1dbb9b72b821729415
+run_name: Decision Tree
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758000435392
+status: 3
+tags: []
+user_id: ganesh

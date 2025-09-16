@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ganesh/OneDrive/Desktop/AI%20Workforce/PT-Task-Financial-dataset-gold-dataset-/financial-ml/src/mlruns/733462115823595432/models/m-54a314302f8047fd898f9c1ac4ac8887/artifacts
+creation_timestamp: 1758001891735
+experiment_id: '733462115823595432'
+last_updated_timestamp: 1758001895419
+model_id: m-54a314302f8047fd898f9c1ac4ac8887
+model_type: null
+name: Support_Vector_Regressor
+source_run_id: 5bb3fc4bc09a4c6a89a1ca6ab9a4ec7f
+status: 2
+status_message: null

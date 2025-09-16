@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/ganesh/OneDrive/Desktop/AI%20Workforce/PT-Task-Financial-dataset-gold-dataset-/financial-ml/src/mlruns/108389455108520450/models/m-b821e0c5b67b4ec6959791ad96dad125/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.5
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+mlflow_version: 3.3.2
+model_id: m-b821e0c5b67b4ec6959791ad96dad125
+model_size_bytes: 2420
+model_uuid: m-b821e0c5b67b4ec6959791ad96dad125
+prompts: null
+run_id: 81b11a12b88b4acba92e8311b217f699
+utc_time_created: '2025-09-16 05:26:49.982405'

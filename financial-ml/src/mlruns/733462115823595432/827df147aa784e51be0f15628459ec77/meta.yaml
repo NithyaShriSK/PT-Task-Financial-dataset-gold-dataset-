@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ganesh/OneDrive/Desktop/AI%20Workforce/PT-Task-Financial-dataset-gold-dataset-/financial-ml/src/mlruns/733462115823595432/827df147aa784e51be0f15628459ec77/artifacts
+end_time: 1758000822647
+entry_point_name: ''
+experiment_id: '733462115823595432'
+lifecycle_stage: active
+run_id: 827df147aa784e51be0f15628459ec77
+run_name: XGBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758000814901
+status: 3
+tags: []
+user_id: ganesh

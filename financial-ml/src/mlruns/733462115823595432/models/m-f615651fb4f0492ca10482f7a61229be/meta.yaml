@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ganesh/OneDrive/Desktop/AI%20Workforce/PT-Task-Financial-dataset-gold-dataset-/financial-ml/src/mlruns/733462115823595432/models/m-f615651fb4f0492ca10482f7a61229be/artifacts
+creation_timestamp: 1758000728846
+experiment_id: '733462115823595432'
+last_updated_timestamp: 1758000734513
+model_id: m-f615651fb4f0492ca10482f7a61229be
+model_type: null
+name: Linear_Regression
+source_run_id: e1636de6d307430c84c3393869ca6e25
+status: 2
+status_message: null

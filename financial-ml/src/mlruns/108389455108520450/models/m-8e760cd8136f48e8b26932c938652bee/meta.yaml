@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ganesh/OneDrive/Desktop/AI%20Workforce/PT-Task-Financial-dataset-gold-dataset-/financial-ml/src/mlruns/108389455108520450/models/m-8e760cd8136f48e8b26932c938652bee/artifacts
+creation_timestamp: 1758000488736
+experiment_id: '108389455108520450'
+last_updated_timestamp: 1758000492589
+model_id: m-8e760cd8136f48e8b26932c938652bee
+model_type: null
+name: AdaBoost
+source_run_id: eaff117aea344b9583d587af65087e20
+status: 2
+status_message: null

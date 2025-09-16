@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ganesh/OneDrive/Desktop/AI%20Workforce/PT-Task-Financial-dataset-gold-dataset-/financial-ml/src/mlruns/733462115823595432/models/m-6d6b7f5b978e43caba2bef67c2610706/artifacts
+creation_timestamp: 1758002025671
+experiment_id: '733462115823595432'
+last_updated_timestamp: 1758002028212
+model_id: m-6d6b7f5b978e43caba2bef67c2610706
+model_type: null
+name: Random_Forest
+source_run_id: 18bc188de1344fe5b3868deef508d114
+status: 2
+status_message: null

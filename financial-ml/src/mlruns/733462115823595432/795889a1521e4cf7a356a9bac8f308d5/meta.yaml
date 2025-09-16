@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ganesh/OneDrive/Desktop/AI%20Workforce/PT-Task-Financial-dataset-gold-dataset-/financial-ml/src/mlruns/733462115823595432/795889a1521e4cf7a356a9bac8f308d5/artifacts
+end_time: 1758001914048
+entry_point_name: ''
+experiment_id: '733462115823595432'
+lifecycle_stage: active
+run_id: 795889a1521e4cf7a356a9bac8f308d5
+run_name: Linear Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758001910285
+status: 3
+tags: []
+user_id: ganesh

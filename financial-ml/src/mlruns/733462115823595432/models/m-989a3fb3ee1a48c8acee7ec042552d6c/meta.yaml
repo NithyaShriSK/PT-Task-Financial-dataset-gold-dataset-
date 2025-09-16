@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ganesh/OneDrive/Desktop/AI%20Workforce/PT-Task-Financial-dataset-gold-dataset-/financial-ml/src/mlruns/733462115823595432/models/m-989a3fb3ee1a48c8acee7ec042552d6c/artifacts
+creation_timestamp: 1758001350957
+experiment_id: '733462115823595432'
+last_updated_timestamp: 1758001354908
+model_id: m-989a3fb3ee1a48c8acee7ec042552d6c
+model_type: null
+name: Decision_Tree
+source_run_id: 2d062c5bac3246a7a6e7ceeb42a613b7
+status: 2
+status_message: null
